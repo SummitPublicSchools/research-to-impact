@@ -216,6 +216,12 @@ Drive link; leave it out for the default photo, or write `none` for no photo),
 `about_network` (partner + funder credits), and the HubSpot keys
 (`hubspot_portal_id`, `hubspot_form_id`, `hubspot_updates_form_id`, `hubspot_region`).
 
+**`show_coming_soon`** decides whether unpublished rows appear on the site as
+"Coming soon" cards. Leave it blank (or `yes`) to show them, which is useful while a
+toolkit is still being built. Write `no` to leave them out: every unpublished row
+disappears from the pages and from search, and a module with nothing published yet is
+hidden too. Nothing is deleted. Set it back to `yes` and they return on the next rebuild.
+
 `privacy` holds the whole Privacy page in one cell. Put each heading on its own short line
 with no full stop, and each paragraph on its own line (Alt+Enter, or Option+Enter on a Mac,
 starts a new line in a cell). An email address in the text becomes a link. If the cell is

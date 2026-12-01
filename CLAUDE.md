@@ -104,6 +104,12 @@ contains one.
   is a paragraph; an email address becomes a mail link. Blank means no page **and no footer
   link**. It says what the site collects — update it when that changes (analytics, a new
   embed, a new form).
+- **`show_coming_soon` (Site tab) hides unpublished rows.** `no` (also `false`, `off`,
+  `hide`) drops every unpublished resource **at build time**, so the titles are not in the
+  page source or search either, and drops any module left with nothing published. Anything
+  else, including blank, keeps the "Coming soon" cards. It runs last in `build.js`, after
+  the warnings have seen the whole sheet. A module intro that itself says "coming soon" is
+  sheet copy and is not touched.
 - **`nav_visible` is a sentinel, not a boolean**: `build.js` tests it against the literal
   string `'hidden-until-live'`. Any other value (including blank) means visible. Setting it
   to `no` or `FALSE` will **not** hide a section.
