@@ -953,6 +953,28 @@ async function main() {
     }
   }
 
+  // ----- show_coming_soon -----
+  // Unpublished rows normally ride along and render as "Coming soon" cards, which
+  // is a useful roadmap while a toolkit is being built and a poor first impression
+  // at launch: 74 of 193 cards said it, 21 of 26 in one toolkit. Setting
+  // show_coming_soon to "no" on the Site tab drops them here, at build time, so
+  // their titles are not in the page source either. A module left with nothing
+  // published goes with them, since its page would be an empty shell. Anything
+  // other than a clear "no" keeps today's behaviour. This runs last, after every
+  // warning above has seen the full sheet.
+  if (/^(no|false|off|hide|hidden)$/i.test(String(S.show_coming_soon || '').trim())) {
+    const before = resources.length;
+    const kept = resources.filter(r => r.published);
+    resources.length = 0; resources.push(...kept);
+    const liveMods = new Set(kept.map(r => r.section + '\u0000' + r.module));
+    const goneMods = [];
+    sections.forEach(s => {
+      s.modules = s.modules.filter(m => liveMods.has(s.name + '\u0000' + m.name) || (goneMods.push(`${s.name} / ${m.name}`), false));
+    });
+    info.push(`show_coming_soon is off: ${before - kept.length} unpublished resource(s) left out` +
+      (goneMods.length ? `, and ${goneMods.length} module(s) with nothing published: ${goneMods.join('; ')}.` : '.'));
+  }
+
   const DATA = { site, sections, nav, resources, r2iHome, proof, startHere, storiesSection: storiesSec ? storiesSec.name : null, searchDocs, audiences };
 
   // ----- SEO / social metadata (build-time so crawlers and link unfurlers,
