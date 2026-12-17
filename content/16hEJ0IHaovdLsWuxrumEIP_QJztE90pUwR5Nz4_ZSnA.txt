@@ -1,23 +1,29 @@
 Co-Planning Sample Agendas from the Field
 The agendas listed below were variations used by IGNITE schools to adapt the practice to their local context.
 Simple Agenda
-This 45-minute sample agenda shows how a team started their meeting with the reflecting on data step to co-plan.
+This 45-minute sample agenda shows how a team started their meeting with the reflecting on data step to co-plan
 Go to Simple Co-Planning Meeting Agenda
 Elements for Strength
-This agenda offers detailed guidance on the elements and actions that make for a strong co-planning meeting.
+This agenda offers detailed guidance on the elements and actions that make for a strong co-planning meeting
 Go to the Detailed Agenda for Strong Co-Planning
 Checklist Agendas
-Provides step-by-step checklists tailored for ELA and Math sessions to ensure all critical co-planning components are covered.
+Provides step-by-step checklists tailored for ELA and Math sessions to ensure all critical co-planning components are covered
 Go to the Checklist Agendas for ELA and Math
 Data Focus Agenda
-Focuses on analyzing student performance data to guide collaborative instruction and targeted interventions.
+Focuses on analyzing student performance data to guide collaborative instruction and targeted interventions
 Go to Data Focus Agenda
 Week at a Glance Agenda
-Helps teams map out learning objectives, activities, and assessments for the entire upcoming week.
+Helps teams map out learning objectives, activities, and assessments for the entire upcoming week
 Go to Week at a Glance Agenda
 Prep Co-Planning Meeting
-Outlines test-preparation steps and high-impact protocols to ensure productive, goal-aligned co-planning meetings.
+Outlines test-preparation steps and high-impact protocols to ensure productive, goal-aligned co-planning meetings
 Go to Protocol for a High Impact Test Prep Co-Planning Meeting
+Co-Planning Meeting Agenda
+From Nashville Classical, provides detailed instructions and examples for guidance at each step
+Go to Nashville Classical Co-Planning Meeting Agenda
+Test-Prep Agenda
+From Nashville Classical, outlines test preparation steps and provides detailed instructions and examples for guidance
+Go to Nashville Classical Test Prep Agenda
 This collection of field resources was gathered from schools across IGNITE Founder and IGNITE Nashville communities. It has been adapted and revised by Marshall CoLab and Diverse Learners Cooperative to provide examples of field adaptations. It is part of the growing Research to Impact Practice toolkit, developed as part of the IGNITE Network resources, to advance outcomes for historically underserved students.
 
 Simple Co-Planning Meeting (45 minutes)
@@ -385,3 +391,234 @@ Commit
 * Clearly log next steps in a shared, centralized location
 * Assign action items to each teacher.
 * Set a timeline for follow-up and data review before the next co-planning meeting.
+
+Co-Planning Meeting Agenda
+Pre-work
+
+30-60 minutes
+* Using the IP lesson reflective guide, complete the first page (know/show, productive struggle, annotated lesson plan) for the next week’s priority lesson.
+* Read the chapters and/or annotate the student work.
+* Coordinate on what data will be brought to the meeting (tracker, exit ticket, assessment) and grade/enter as needed.
+* Assessment: Bring priority/cusp scholar assessment and student/teacher assessment exemplar
+* Exit tickets: Bring priority/cusp scholar exit tickets and a student/teacher exemplar exit ticket
+* Data tracker: Bring data tracker/lesson plan with anecdotal data from priority lesson.
+Connect, Reflect and Set
+
+2 minutes
+Review (and refresh, as necessary) norms for co-planning.
+
+Reconnect about what has happened since the last co-planning session.
+* What changes or progress for students resulted from our last co-planning meeting?
+* What lesson adaptations were most impactful? Why?
+
+Set intentions for the meeting.
+* Complete the Lesson Reflective Guide to submit to our coach by the end of the meeting.
+Data Analysis + Reflect on Data
+
+10 minutes
+
+Depending on the co-teachers’ decision or a coach's recommendation, teachers will follow the protocols below to analyze and reflect on classroom data before planning for upcoming lessons.
+
+Data Tracker Protocol from Priority Lesson
+What is the Standard/Objective of the priority lesson?
+
+What was the task or question from the productive struggle where we took data?
+
+What was the % mastery of the class? % mastery of gened students? % mastery of SPED students?
+
+What was the exemplar that we planned for?
+
+Errors:
+What errors did scholars make?
+What are the misunderstandings that they have?
+* *
+
+Based on the errors, what is the highest-leverage gap? Students did/did not...(action)because...(conceptual misunderstanding)
+ie: Scholars are drawing an insufficient connection between the evidence and their claim because they don’t understand that explanation and analysis of evidence is the most important part.
+
+What did we do in the moment to address the errors? Did it work and why?
+
+What do we need to consider in future lessons given our response to data in the moment?
+
+Exit Ticket/
+Assessment Protocol (Unit/Quiz)
+What is the Standard/Objective that we assessed?
+
+What was the task or question from the exit ticket or assessment?
+
+What was the % mastery of the class? % mastery of gened students? % mastery of SPED students?
+
+What was the teacher exemplar that we planned for?
+
+What was the scholar exemplar that we saw on paper?
+
+What did this scholar do that showed mastery?
+
+Errors
+What errors did scholars make?
+What are the misunderstandings that they have, using our unpacking of the rubric item?
+* *
+
+Based on the errors, what is the highest-leverage gap? Students did/did not...(action)because...(conceptual misunderstanding)
+ie: Scholars are drawing an insufficient connection between the evidence they’ve chosen and their claim because they do not understand that explanation and analysis of the evidence is the most important part.
+
+Transition statement: “Now that we know the gap/errors we have seen, let’s keep these in mind as we plan for our upcoming lessons and anticipate misunderstandings.”
+Align
+
+(Objective, Know/Show and Productive Struggle)
+
+6 minutes
+* Align on the primary objective for the lesson.
+* In our own words, what do we want scholars to walk away with at the end of this lesson?
+* Spar on the Know/Show Chart
+* What did we both have in our know/show chart?
+* What do we want to add to our know/show charts to improve student outcomes and improve our content knowledge?
+* Align on Productive Struggle of the lesson and why it is the productive struggle.
+* STEM/Specials: What’s the most rigorous question/task that requires scholars to demonstrate mastery of the lesson objective and concept(s)?
+* Humanities: What section(s) of text must readers make sense of to fully comprehend the text and its key understanding(s)? What question(s)/tasks require them to demonstrate that understanding?
+Reflect and Remove
+
+(Exemplar, If/Then Planning)
+
+11 minutes
+* What is the Exemplar Response for the Productive Struggle?
+* What do I want scholars to write, do, think, or say in response to this question/task to demonstrate they have met the bar?
+* Depending on if exemplar response is provided, a prepared exemplar response can include:
+* Annotated (underlining, highlighting) exemplar responses provided by the curriculum
+* Bulleted or fully scripted exemplar scholar responses from the teacher
+* Completed problem sets that show the work (e.g., steps taken, representations, multiple solution pathways, etc.)
+* For text-based instruction, exemplary text annotations should accompany exemplar responses to questions/tasks
+* In all cases, planned exemplary scholar responses should reflect grade-level expectations. This includes:
+* Accurate solutions and appropriate use of mathematical practices
+* Use of precise, domain-specific vocabulary
+* Meeting the depth and breadth of grade-level TN academic standards
+* For text-based instruction, providing relevant, sufficient text-evidence (explicitly cited for grades 3+) to support ideas/claim
+Remove
+
+(Exemplar, If/Then Planning)
+
+11 minutes
+* What is the Criteria for Success that we need to see in the exemplar scholar response?
+* CFS are the characteristics of a response that meets the bar for grade-level learning. They should be transferable across student responses and student-friendly, so that scholars can identify CFS in a model and/or use the CFS as feedback to upgrade their own responses. Examples include:
+* Writing: scholars’ thesis statements should state a clear claim, clarify the scope of the claim, include all assertions
+* Math: answers should include a mathematically accurate answer, a representation, and show all work
+* Considering scholars’ recent data (exit ticket, assessment, observational) that we reviewed, aligns to priority lesson objectives (ie: review an exit ticket on theme if the objective for the upcoming priority lesson is around theme). Focus on trends at a class level and by key subgroups.
+* What trends did we find and the root cause of the trend?
+* Who will need additional support with this upcoming lesson? With what? Why?
+* After briefly reviewing, begin if/then planning by anticipating errors, misconceptions, and/or partial thinking and plans for the least invasive response in order to support all scholars in meeting the grade-level bar. This can look like:
+* A chart or notes with anticipated limited responses (almost/partial/further off/can’t access)
+* A plan for how to best address these gaps which could include:
+* Stretch It
+* Break It Down
+* Error Analysis
+* Scripted model/Think Aloud
+* Redirect to key text sections
+* Giving a sentence starter
+Plan
+
+(Means of Participation)
+
+12 minutes
+Using data reflection from above, plan for data-driven Means of Participation.
+
+* What engagement and academic strategies will we use at key points in the lesson to ensure scholars are joyfully engaged in the rigor of the lesson?
+* Where might we facilitate a “peak moment” of joy for scholars?
+* How will we cut, edit, or adjust the lesson to maximize time on the productive struggle, eliminate unnecessary scaffolds, and meet pacing needs for your instructional block?
+* What high-impact co-teaching models will we use? What sections will each teacher lead? How will we respond to data at the moment to serve all scholars?
+Commit and Close
+
+3 minutes
+* Clearly log next steps for planning and implementation in the co-planning meeting tracker where both teachers and coaches can access them equally.
+* Send coach final IP reflective guide by 5:00PM on Thursday.
+
+Co-Planning Meeting Agenda for Test Prep
+Pre-work
+
+30-60 minutes
+* Use your Test Prep PMP for the following:
+* Review student data, including TCAP goals, historical TCAP data, current Aimsweb data and achievement on 2025 TCAP Practice tests.
+* Identify specific standards or question types where students are high priority for students in class.
+* Using the IP lesson reflective guide, to prepare for upcoming lessons and share together.
+* Utilize accommodation/accessibility manual to prepare for and deliver accommodations in upcoming lessons that mirror TCAP testing.
+* Coordinate on what data will be brought to the meeting (tracker, exit ticket, formative assessment) and grade/enter as needed.
+* Formative Assessment: Bring priority/cusp scholar assessment and student/teacher assessment exemplar
+* Exit tickets: Bring priority/cusp scholar exit tickets and a student/teacher exemplar exit ticket
+* Data tracker or Second Set: Bring data tracker/lesson plan with anecdotal data from priority lesson.
+Review and Reflect
+
+5 minutes
+Review Last Week:
+* What changes or progress for students resulted from our last co-planning meeting?
+* What lesson adaptations or test-taking strategies/habits were most impactful?
+* Why?
+Set intentions for this meeting:
+* What is the priority lesson(s) will we work on?
+* What is the priority test-taking skill (from the playbook) we want to focus on this week?
+* What do we need to complete by the end of our time together?
+* Which students or subgroups will be the primary focus of planning?
+Data Analysis + Reflect on Data
+
+10 minutes
+
+PMP Analysis
+* Pull up your PMP and TCAP Practice Test to answer the following questions:
+* What trends are emerging in TCAP practice performance tied to the priority standard(s) or lesson(s) for this week?
+* Are there discrepancies between students with disabilities and their peers?
+* What is the root cause of these trends?
+* What is our focus area/standard?
+Formative Assessment Data
+* Pull up your most recent formative data to answer the following questions:
+* What trends are emerging?
+* What is the root cause of these trends?
+* Based on the formative data, what standard(s) do we need to re-teach?
+Goal Setting
+* Set 1-2 weekly micro-goals for priority students or subgroups. Example goals:
+* By the end of the week, Students A, B, C & D will score >80% on TCAP aligned exit ticket aligned to Standard X with the use of their accommodations.
+* The class average on the TCAP aligned exit ticket for Standard Y will increase by 10% with a gap of <10% between students with and without disabilities.
+Align
+
+(Priorities and Productive Struggle)
+
+15 minutes
+1. Discuss the lesson objective(s) and how they align to Tennessee State Standards and TCAP assessment expectations.
+1. What does the objective mean in the context of TCAP testing?
+2. What do students need to know and be able to show to demonstrate mastery of the objective?
+3. What prerequisite skills, vocabulary, or test-taking strategies will students need?
+1. ALIGN on TCAP aligned exit ticket
+1. What does mastery look like on this standard or question type? What is the exemplar response?
+2. What common misconceptions or error patterns might students show?
+2. Review the most challenging portions of lesson activities or test prep materials.
+1. Where are we likely to see the greatest student struggles?
+2. How will we use checks for understanding to identify misconceptions in real time?
+1. What testing strategies will we redirect students to use before prompting?
+2. How will we use the least-invasive prompt to promote independence while also addressing the misconceptions (ie: Nonverbally point to the text, circle a word in the question, “ask yourself if that makes sense?” “check back in your text”)
+Remove and Plan
+
+(Adjust and Adapt Instruction)
+
+11 minutes
+Utilize each teacher’s expertise to preserve rigor while attending to accessibility.
+
+1. REMOVE:
+1. Address knowledge, vocabulary, skill and test formatting gaps that could hinder success on TCAP questions.
+2. Provide explicit instruction on how to use testing accommodations (e.g., text-to-speech, extended time) and practice self-advocacy by teaching students how to request accommodations during testing (especially re-reading).
+3. Identify and model test-taking strategies that remove barriers for students on online tests, such as:
+1. Showing work on scratch paper.
+2. Using scratch paper to double-check answers.
+3. Annotating and organizing thinking using scratch paper before submitting answers.
+4. Incorporate positive praise aligned to the school-wide test prep initiative theme (e.g., "MLB World Series") to reinforce effort, perseverance, and strategic test-taking behaviors
+2. PLAN:
+1. Co-plan your highest-priority plan OR your re-reach based on practice test or formative data.
+2. Choose high-impact co-teaching models (parallel teaching, station teaching, or alternative teaching) aligned to the lesson objective and students' needs.
+3. Identify opportunities for the special educator to:
+1. Use direct service time to reinforce tested skills and priority standards.
+2. Provide small group instruction during general education lessons.
+4. Identify opportunities for the general educator to strategically group students and provide scaffolds during whole-group instruction.
+5. Identify ownership of directly teaching accommodations for test taking skills.
+
+Commit and Close
+
+3 minutes
+* Determine follow-up: Do we feel prepared for upcoming lessons? Do we need to meet again? If so, when?
+* Write down next steps and tag yourself or your co-teacher to ensure it gets done.
+* Fill out the lab notebook (Friday) If meeting again (even for a quick morning huddle), document.
